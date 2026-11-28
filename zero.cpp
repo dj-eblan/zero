@@ -1,3 +1,4 @@
+//simple fun bash util
 #include <iostream>
 #include <string>
 #include <asio.hpp>
